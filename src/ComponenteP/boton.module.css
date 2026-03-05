@@ -1,0 +1,14 @@
+.boton {
+  background-color: #0d0494;
+  color: rgb(19, 18, 18);
+  padding: 10px 30px;
+  border-radius: 20px;
+  border: none;
+  font-weight: bold;
+  transition:  transform 0.3s;
+}
+
+.boton:hover {
+  background-color: #063bcc;
+  transform: scale(1.05, 1.20);
+}
